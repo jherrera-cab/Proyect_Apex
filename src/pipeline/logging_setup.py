@@ -25,4 +25,4 @@ def setup_logging() -> None:
         level="INFO"
         
     )
-
+    return logger
