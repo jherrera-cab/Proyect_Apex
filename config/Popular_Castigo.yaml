@@ -4,7 +4,7 @@ popular_castigo:
     - "account"
     - "demografic"
   sources: 
-  - excel_dir: "Y:/Coordinador/RECUPERADO/BANCO POPULAR/2026/DICIEMBRE/FTP/02/BP_SYNERJOY.xlsx"
+  - excel_dir: "Y:/Coordinador/RECUPERADO/BANCO POPULAR/2026/DICIEMBRE/FTP/07/BP_SYNERJOY.xlsx"
     name_file: "bp_synerjoy"
     sheet_name:
       name: "Sheet1"

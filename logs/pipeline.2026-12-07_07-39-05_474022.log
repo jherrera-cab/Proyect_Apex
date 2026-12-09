@@ -1,0 +1,26 @@
+ 2026/12/07 07:39:05 | INFO     |__main__ : load_and_validate_config : 24 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/07 07:39:05 | SUCCESS  |__main__ : load_and_validate_config : 37 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/07 07:58:01 | INFO     |__main__ : load_and_validate_config : 24 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/07 07:58:01 | SUCCESS  |__main__ : load_and_validate_config : 37 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/07 07:59:46 | INFO     |__main__ : load_and_validate_config : 24 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/07 07:59:46 | SUCCESS  |__main__ : load_and_validate_config : 37 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/07 08:07:20 | INFO     |__main__ : load_and_validate_config : 24 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/07 08:07:20 | SUCCESS  |__main__ : load_and_validate_config : 37 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/07 08:10:02 | INFO     |__main__ : load_and_validate_config : 24 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/07 08:10:02 | SUCCESS  |__main__ : load_and_validate_config : 37 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/07 08:13:21 | INFO     |__main__ : load_and_validate_config : 24 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/07 08:13:21 | SUCCESS  |__main__ : load_and_validate_config : 37 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/07 08:14:45 | INFO     |__main__ : load_and_validate_config : 24 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/07 08:14:45 | SUCCESS  |__main__ : load_and_validate_config : 37 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/07 08:15:03 | INFO     |__main__ : load_and_validate_config : 24 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/07 08:15:03 | SUCCESS  |__main__ : load_and_validate_config : 37 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/07 11:02:11 | INFO     |__main__ : load_and_validate_config : 25 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/07 11:02:11 | SUCCESS  |__main__ : load_and_validate_config : 38 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/07 11:02:33 | INFO     |__main__ : load_and_validate_config : 25 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/07 11:02:33 | SUCCESS  |__main__ : load_and_validate_config : 38 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/07 11:05:01 | INFO     |__main__ : load_and_validate_config : 25 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/07 11:05:01 | SUCCESS  |__main__ : load_and_validate_config : 38 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/07 12:01:58 | INFO     |src.read_yaml.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/07 12:01:58 | SUCCESS  |src.read_yaml.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/07 12:50:32 | INFO     |src.read_yaml.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/07 12:50:32 | SUCCESS  |src.read_yaml.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
