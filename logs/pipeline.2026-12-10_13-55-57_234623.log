@@ -1,0 +1,157 @@
+ 2026/12/10 13:55:57 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/10 13:55:57 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/10 13:56:39 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/10 13:56:39 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/10 13:57:25 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/10 13:57:25 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/10 14:36:34 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/10 14:36:34 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/10 14:36:40 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/10 14:36:40 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/10 15:31:47 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/10 15:31:47 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/10 15:35:57 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/10 15:35:57 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/10 15:38:11 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/10 15:38:11 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/10 15:38:21 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/10 15:38:21 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/10 15:39:34 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/10 15:39:34 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/10 15:39:34 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/10 15:39:45 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/10 15:39:45 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 07:37:26 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 07:37:26 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 07:37:26 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 07:37:37 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/11 07:37:37 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 07:39:47 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 07:39:47 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 07:39:47 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 07:39:58 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/11 07:39:58 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 07:40:53 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 07:40:53 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 07:40:53 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 07:41:06 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/11 07:41:06 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 08:46:25 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 08:46:25 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 08:46:25 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 08:46:54 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 08:46:54 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 08:46:54 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 08:47:05 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/11 08:47:05 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 08:47:51 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 08:47:51 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 08:47:51 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 08:48:03 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/11 08:48:03 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 08:49:00 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 08:49:00 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 08:49:00 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 08:49:11 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/11 08:49:11 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 08:50:41 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 08:50:41 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 08:50:41 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 08:50:52 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/11 08:50:52 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 08:51:07 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 08:51:07 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 08:51:07 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 08:51:18 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/11 08:51:18 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 08:51:18 | INFO     |src.sync.update_db : insert_new_data : 10 - Inicio proceso INSERT en la base de datos, tabla:client
+ 2026/12/11 08:56:17 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 08:56:17 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 08:56:17 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 08:56:29 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 23 - Lectura archivo excel completada con exito.
+ 2026/12/11 08:56:29 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 30 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 08:56:29 | INFO     |src.sync.update_db : insert_new_data : 10 - Inicio proceso INSERT en la base de datos, tabla: client
+ 2026/12/11 09:02:31 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 09:02:31 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 09:02:31 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 09:04:46 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 31 - Lectura archivo excel completada con exito.
+ 2026/12/11 09:04:46 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 38 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 09:05:47 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 09:05:47 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 09:05:47 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 09:06:18 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 31 - Lectura archivo excel completada con exito.
+ 2026/12/11 09:06:18 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 38 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 09:06:18 | INFO     |src.sync.update_db : insert_new_data : 10 - Inicio proceso INSERT en la base de datos, tabla: client
+ 2026/12/11 09:06:19 | SUCCESS  |src.sync.update_db : insert_new_data : 19 - Insercion completada exitosamente
+ 2026/12/11 09:18:28 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 09:18:28 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 09:18:28 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 09:18:40 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 32 - Lectura archivo excel completada con exito.
+ 2026/12/11 09:18:40 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 39 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 09:18:40 | INFO     |src.sync.update_db : insert_new_data : 10 - Inicio proceso INSERT en la base de datos, tabla: client
+ 2026/12/11 09:19:05 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 09:19:05 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 09:19:05 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 09:19:15 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 32 - Lectura archivo excel completada con exito.
+ 2026/12/11 09:19:15 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 39 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 09:19:15 | INFO     |src.sync.update_db : insert_new_data : 10 - Inicio proceso INSERT en la base de datos, tabla: client
+ 2026/12/11 09:19:59 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 09:19:59 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 09:19:59 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\07\BP_SYNERJOY.xlsx
+ 2026/12/11 09:20:09 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 32 - Lectura archivo excel completada con exito.
+ 2026/12/11 09:20:09 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 39 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 09:20:09 | INFO     |src.sync.update_db : insert_new_data : 10 - Inicio proceso INSERT en la base de datos, tabla: client
+ 2026/12/11 09:20:10 | SUCCESS  |src.sync.update_db : insert_new_data : 23 - Insercion completada exitosamente
+ 2026/12/11 09:21:17 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 09:21:17 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 09:21:17 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\10\BP_SYNERJOY.xlsx
+ 2026/12/11 09:21:25 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 32 - Lectura archivo excel completada con exito.
+ 2026/12/11 09:21:25 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 39 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 09:21:25 | INFO     |src.sync.update_db : insert_new_data : 10 - Inicio proceso INSERT en la base de datos, tabla: client
+ 2026/12/11 09:21:25 | SUCCESS  |src.sync.update_db : insert_new_data : 23 - Insercion completada exitosamente
+ 2026/12/11 10:02:03 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 10:02:03 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 10:02:03 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\09\BP_SYNERJOY.xlsx
+ 2026/12/11 10:02:07 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 32 - Lectura archivo excel completada con exito.
+ 2026/12/11 10:02:07 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 39 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 10:02:07 | INFO     |src.sync.update_db : insert_new_data : 10 - Inicio proceso INSERT en la base de datos, tabla: client
+ 2026/12/11 10:02:08 | SUCCESS  |src.sync.update_db : insert_new_data : 23 - Insercion completada exitosamente
+ 2026/12/11 10:32:06 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 10:32:06 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 10:32:06 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\09\BP_SYNERJOY.xlsx
+ 2026/12/11 10:32:10 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 32 - Lectura archivo excel completada con exito.
+ 2026/12/11 10:32:10 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 39 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 10:32:37 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 10:32:37 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 10:32:37 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\10\BP_SYNERJOY.xlsx
+ 2026/12/11 10:33:19 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 32 - Lectura archivo excel completada con exito.
+ 2026/12/11 10:33:19 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 39 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 10:35:41 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 10:35:41 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 10:35:41 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\10\BP_SYNERJOY.xlsx
+ 2026/12/11 10:35:43 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 32 - Lectura archivo excel completada con exito.
+ 2026/12/11 10:35:43 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 39 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 10:36:26 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 10:36:26 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 10:36:26 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\10\BP_SYNERJOY.xlsx
+ 2026/12/11 10:36:28 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 32 - Lectura archivo excel completada con exito.
+ 2026/12/11 10:36:28 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 39 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 12:10:11 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 12:10:11 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 12:10:11 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\10\BP_SYNERJOY.xlsx
+ 2026/12/11 12:10:23 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 32 - Lectura archivo excel completada con exito.
+ 2026/12/11 12:10:23 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 39 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 12:11:12 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 12:11:12 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 12:11:12 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\10\BP_SYNERJOY.xlsx
+ 2026/12/11 12:11:25 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 32 - Lectura archivo excel completada con exito.
+ 2026/12/11 12:11:25 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 39 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 12:11:25 | INFO     |src.sync.update_db : update_data : 28 - Inicio proceso UPDATE en la base de datos, tabla: client
+ 2026/12/11 12:11:25 | SUCCESS  |src.sync.update_db : update_data : 49 - UPDATE completado. Filas afectadas: 39
+ 2026/12/11 12:15:21 | INFO     |src.db.read.read_yaml : load_and_validate_config : 18 - Leyendo archivo de configurarion: config\Popular_Castigo.yaml
+ 2026/12/11 12:15:21 | SUCCESS  |src.db.read.read_yaml : load_and_validate_config : 31 - Configuracion 'popular_castigo validada correctamente. Total columnas mapeadas: 2
+ 2026/12/11 12:15:21 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 12 - Proceso de lectura archivo excel: Y:\Coordinador\RECUPERADO\BANCO POPULAR\2026\DICIEMBRE\FTP\10\BP_SYNERJOY.xlsx
+ 2026/12/11 12:22:02 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 32 - Lectura archivo excel completada con exito.
+ 2026/12/11 12:22:02 | SUCCESS  |src.db.read.read_excel : read_source_lazy : 39 - Filtro aplicado en la lectura exitosamente
+ 2026/12/11 12:22:02 | INFO     |src.sync.update_db : update_data : 28 - Inicio proceso UPDATE en la base de datos, tabla: client
+ 2026/12/11 12:22:02 | SUCCESS  |src.sync.update_db : update_data : 50 - UPDATE completado. Filas afectadas: 39
